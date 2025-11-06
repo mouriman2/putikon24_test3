@@ -1,0 +1,553 @@
+2025-07-23 00:10:26,058 - mcp.server.lowlevel.server - DEBUG - [server.py:154] - Initializing server 'UnrealMCP'
+2025-07-23 00:10:26,058 - mcp.server.lowlevel.server - DEBUG - [server.py:386] - Registering handler for ListToolsRequest
+2025-07-23 00:10:26,058 - mcp.server.lowlevel.server - DEBUG - [server.py:447] - Registering handler for CallToolRequest
+2025-07-23 00:10:26,058 - mcp.server.lowlevel.server - DEBUG - [server.py:263] - Registering handler for ListResourcesRequest
+2025-07-23 00:10:26,058 - mcp.server.lowlevel.server - DEBUG - [server.py:291] - Registering handler for ReadResourceRequest
+2025-07-23 00:10:26,059 - mcp.server.lowlevel.server - DEBUG - [server.py:235] - Registering handler for PromptListRequest
+2025-07-23 00:10:26,059 - mcp.server.lowlevel.server - DEBUG - [server.py:250] - Registering handler for GetPromptRequest
+2025-07-23 00:10:26,059 - mcp.server.lowlevel.server - DEBUG - [server.py:276] - Registering handler for ListResourceTemplatesRequest
+2025-07-23 00:10:26,083 - UnrealMCP - INFO - [editor_tools.py:369] - Editor tools registered successfully
+2025-07-23 00:10:26,091 - UnrealMCP - INFO - [blueprint_tools.py:420] - Blueprint tools registered successfully
+2025-07-23 00:10:26,099 - UnrealMCP - INFO - [node_tools.py:430] - Blueprint node tools registered successfully
+2025-07-23 00:10:26,100 - UnrealMCP - INFO - [project_tools.py:64] - Project tools registered successfully
+2025-07-23 00:10:26,108 - UnrealMCP - INFO - [umg_tools.py:333] - UMG tools registered successfully
+2025-07-23 00:10:26,108 - UnrealMCP - INFO - [unreal_mcp_server.py:376] - Starting MCP server with stdio transport
+2025-07-23 00:10:26,113 - asyncio - DEBUG - [proactor_events.py:634] - Using proactor: IocpProactor
+2025-07-23 00:10:26,117 - UnrealMCP - INFO - [unreal_mcp_server.py:242] - UnrealMCP server starting up
+2025-07-23 00:10:26,117 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:10:26,118 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:10:26,118 - UnrealMCP - INFO - [unreal_mcp_server.py:246] - Connected to Unreal Engine on startup
+2025-07-23 00:10:26,121 - mcp.server.lowlevel.server - DEBUG - [server.py:588] - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2025-07-23 00:10:26,121 - mcp.server.lowlevel.server - DEBUG - [server.py:588] - Received message: <mcp.shared.session.RequestResponder object at 0x000002C776F891C0>
+2025-07-23 00:10:26,123 - mcp.server.lowlevel.server - INFO - [server.py:625] - Processing request of type ListToolsRequest
+2025-07-23 00:10:26,123 - mcp.server.lowlevel.server - DEBUG - [server.py:627] - Dispatching request of type ListToolsRequest
+2025-07-23 00:10:26,123 - mcp.server.lowlevel.server - DEBUG - [server.py:668] - Response sent
+2025-07-23 00:14:08,203 - mcp.server.lowlevel.server - DEBUG - [server.py:588] - Received message: <mcp.shared.session.RequestResponder object at 0x000002C775960D70>
+2025-07-23 00:14:08,203 - mcp.server.lowlevel.server - INFO - [server.py:625] - Processing request of type CallToolRequest
+2025-07-23 00:14:08,203 - mcp.server.lowlevel.server - DEBUG - [server.py:627] - Dispatching request of type CallToolRequest
+2025-07-23 00:14:08,208 - mcp.server.lowlevel.server - DEBUG - [server.py:154] - Initializing server 'UnrealMCP'
+2025-07-23 00:14:08,208 - mcp.server.lowlevel.server - DEBUG - [server.py:386] - Registering handler for ListToolsRequest
+2025-07-23 00:14:08,208 - mcp.server.lowlevel.server - DEBUG - [server.py:447] - Registering handler for CallToolRequest
+2025-07-23 00:14:08,208 - mcp.server.lowlevel.server - DEBUG - [server.py:263] - Registering handler for ListResourcesRequest
+2025-07-23 00:14:08,208 - mcp.server.lowlevel.server - DEBUG - [server.py:291] - Registering handler for ReadResourceRequest
+2025-07-23 00:14:08,208 - mcp.server.lowlevel.server - DEBUG - [server.py:235] - Registering handler for PromptListRequest
+2025-07-23 00:14:08,208 - mcp.server.lowlevel.server - DEBUG - [server.py:250] - Registering handler for GetPromptRequest
+2025-07-23 00:14:08,209 - mcp.server.lowlevel.server - DEBUG - [server.py:276] - Registering handler for ListResourceTemplatesRequest
+2025-07-23 00:14:08,218 - UnrealMCP - INFO - [editor_tools.py:369] - Editor tools registered successfully
+2025-07-23 00:14:08,225 - UnrealMCP - INFO - [blueprint_tools.py:420] - Blueprint tools registered successfully
+2025-07-23 00:14:08,237 - UnrealMCP - INFO - [node_tools.py:430] - Blueprint node tools registered successfully
+2025-07-23 00:14:08,238 - UnrealMCP - INFO - [project_tools.py:64] - Project tools registered successfully
+2025-07-23 00:14:08,245 - UnrealMCP - INFO - [umg_tools.py:333] - UMG tools registered successfully
+2025-07-23 00:14:08,245 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:14:08,261 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:14:08,261 - UnrealMCP - INFO - [editor_tools.py:123] - Creating actor 'MyWall' of type 'StaticMeshActor' with params: {'name': 'MyWall', 'type': 'STATICMESHACTOR', 'location': [500.0, 0.0, 100.0], 'rotation': [0.0, 0.0, 0.0]}
+2025-07-23 00:14:08,261 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:14:08,262 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:14:08,262 - UnrealMCP - INFO - [unreal_mcp_server.py:151] - Sending command: {"type": "spawn_actor", "params": {"name": "MyWall", "type": "STATICMESHACTOR", "location": [500.0, 0.0, 100.0], "rotation": [0.0, 0.0, 0.0]}}
+2025-07-23 00:14:08,382 - UnrealMCP - INFO - [unreal_mcp_server.py:101] - Received complete response (183 bytes)
+2025-07-23 00:14:08,382 - UnrealMCP - INFO - [unreal_mcp_server.py:159] - Complete response from Unreal: {'status': 'success', 'result': {'name': 'MyWall', 'class': 'StaticMeshActor', 'location': [500, 0, 100], 'rotation': [0, 0, 0], 'scale': [1, 1, 1]}}
+2025-07-23 00:14:08,382 - UnrealMCP - INFO - [editor_tools.py:131] - Actor creation response: {'status': 'success', 'result': {'name': 'MyWall', 'class': 'StaticMeshActor', 'location': [500, 0, 100], 'rotation': [0, 0, 0], 'scale': [1, 1, 1]}}
+2025-07-23 00:14:08,384 - mcp.server.lowlevel.server - DEBUG - [server.py:668] - Response sent
+2025-07-23 00:14:15,703 - mcp.server.lowlevel.server - DEBUG - [server.py:588] - Received message: <mcp.shared.session.RequestResponder object at 0x000002C776F89340>
+2025-07-23 00:14:15,703 - mcp.server.lowlevel.server - INFO - [server.py:625] - Processing request of type CallToolRequest
+2025-07-23 00:14:15,703 - mcp.server.lowlevel.server - DEBUG - [server.py:627] - Dispatching request of type CallToolRequest
+2025-07-23 00:14:15,703 - UnrealMCP - WARNING - [unreal_mcp_server.py:222] - Existing connection failed: 'NoneType' object has no attribute 'sendall'
+2025-07-23 00:14:15,703 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:14:15,704 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:14:15,704 - UnrealMCP - INFO - [unreal_mcp_server.py:231] - Successfully reconnected to Unreal Engine
+2025-07-23 00:14:15,704 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:14:15,704 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:14:15,704 - UnrealMCP - INFO - [unreal_mcp_server.py:151] - Sending command: {"type": "get_actors_in_level", "params": {}}
+2025-07-23 00:14:15,832 - UnrealMCP - DEBUG - [unreal_mcp_server.py:105] - Received partial response, waiting for more data...
+2025-07-23 00:14:15,832 - UnrealMCP - DEBUG - [unreal_mcp_server.py:105] - Received partial response, waiting for more data...
+2025-07-23 00:14:15,832 - UnrealMCP - DEBUG - [unreal_mcp_server.py:105] - Received partial response, waiting for more data...
+2025-07-23 00:14:15,834 - UnrealMCP - INFO - [unreal_mcp_server.py:101] - Received complete response (15928 bytes)
+2025-07-23 00:14:15,834 - UnrealMCP - INFO - [unreal_mcp_server.py:159] - Complete response from Unreal: {'status': 'success', 'result': {'actors': [{'name': 'WorldSettings', 'class': 'WorldSettings', 'location': [0, 0, 0], 'rotation': [0, 0, 0], 'scale': [1, 1, 1]}, {'name': 'Brush_0', 'class': 'Brush', 'location': [0, 0, 0], 'rotation': [0, 0, 0], 'scale': [1, 1, 1]}, {'name': 'WorldDataLayers', 'class': 'WorldDataLayers', 'location': [0, 0, 0], 'rotation': [0, 0, 0], 'scale': [1, 1, 1]}, {'name': 'DefaultPhysicsVolume_0', 'class': 'DefaultPhysicsVolume', 'location': [0, 0, 0], 'rotation': [0, 0, 0], 'scale': [1, 1, 1]}, {'name': 'GameplayDebuggerPlayerManager_0', 'class': 'GameplayDebuggerPlayerManager', 'location': [0, 0, 0], 'rotation': [0, 0, 0], 'scale': [1, 1, 1]}, {'name': 'ChaosDebugDrawActor', 'class': 'Actor', 'location': [0, 0, 0], 'rotation': [0, 0, 0], 'scale': [1, 1, 1]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961941707', 'class': 'StaticMeshActor', 'location': [1500, -1200, 0], 'rotation': [0, -89.999999, 0], 'scale': [6, 3, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961895678', 'class': 'StaticMeshActor', 'location': [200, -500, 0], 'rotation': [0, -179.999999, 0], 'scale': [4.000001, 4, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961938703', 'class': 'StaticMeshActor', 'location': [-500, -200, 0], 'rotation': [0, 90.000002, 0], 'scale': [4.000001, 4, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961937702', 'class': 'StaticMeshActor', 'location': [0, -10, 200], 'rotation': [0, 0, 0], 'scale': [7, 7, 0.1]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961939704', 'class': 'StaticMeshActor', 'location': [200, -200.000014, -100], 'rotation': [0, -89.99999600000002, 0], 'scale': [6.5, 6.5, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961929694', 'class': 'StaticMeshActor', 'location': [500, 200, 0], 'rotation': [0, -90.00000000000001, 0], 'scale': [4.000001, 4, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961928692', 'class': 'StaticMeshActor', 'location': [0, 0, 0], 'rotation': [0, 0, 0], 'scale': [400, 400, 400]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961947714', 'class': 'StaticMeshActor', 'location': [-1500, 1200, 0], 'rotation': [0, -179.999995, 0], 'scale': [3, 4, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961896680', 'class': 'StaticMeshActor', 'location': [-1500.000021, 1500, 0], 'rotation': [0, -89.99999600000002, 0], 'scale': [6, 6, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961964736', 'class': 'StaticMeshActor', 'location': [-1200, -1500, 0], 'rotation': [0, -179.999998, 0], 'scale': [6, 3, 2]}, {'name': 'VolumetricCloud_UAID_F4A475FF15A3736A02_1961900685', 'class': 'VolumetricCloud', 'location': [0, 0, 820], 'rotation': [0, 0, 0], 'scale': [1, 1, 1]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961937701', 'class': 'StaticMeshActor', 'location': [1900, -10, 0], 'rotation': [0, 89.999999, 0], 'scale': [5, 5, 4]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961899684', 'class': 'StaticMeshActor', 'location': [200, 209.999986, 0], 'rotation': [0, 2.9999999924257273e-06, 0], 'scale': [6, 6, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961949717', 'class': 'StaticMeshActor', 'location': [1900, -10, 0], 'rotation': [0, 179.999998, 0], 'scale': [5, 5, 4]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961952720', 'class': 'StaticMeshActor', 'location': [200, 210, 0], 'rotation': [0, 89.999999, 0], 'scale': [3, 4, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961923687', 'class': 'StaticMeshActor', 'location': [10, -1900, 0], 'rotation': [0, 0, 0], 'scale': [5.000005, 5.000005, 4]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961892675', 'class': 'StaticMeshActor', 'location': [-1500, 1200, 0], 'rotation': [0, 90.00000299999999, 0], 'scale': [6, 3, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961948715', 'class': 'StaticMeshActor', 'location': [10, 1900, 0], 'rotation': [0, -179.999999, 0], 'scale': [5, 5, 4]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961945711', 'class': 'StaticMeshActor', 'location': [-2000, -2000, 0], 'rotation': [0, 0, 0], 'scale': [2, 40, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961929693', 'class': 'StaticMeshActor', 'location': [-2000, -2000, 200], 'rotation': [0, 0, 0], 'scale': [1, 40, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961952721', 'class': 'StaticMeshActor', 'location': [1200, 1500, 0], 'rotation': [0, 90.000002, 0], 'scale': [3, 4, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961956726', 'class': 'StaticMeshActor', 'location': [1900, -2000, 200], 'rotation': [0, 0, 0], 'scale': [1, 40, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961935699', 'class': 'StaticMeshActor', 'location': [-199.999966, 209.999986, -100], 'rotation': [0, 90.00000299999999, 0], 'scale': [6.5, 6.5, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961957728', 'class': 'StaticMeshActor', 'location': [-1200, -1500, 0], 'rotation': [0, -89.99999600000002, 0], 'scale': [3, 4, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961891674', 'class': 'StaticMeshActor', 'location': [1500, -1200, 0], 'rotation': [0, 2.9999999924257273e-06, 0], 'scale': [3, 4, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961949716', 'class': 'StaticMeshActor', 'location': [-1500.000014, -1200.000014, 0], 'rotation': [0, -179.999998, 0], 'scale': [3, 3, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961954723', 'class': 'StaticMeshActor', 'location': [-1800.000014, -1200.00003, 0], 'rotation': [0, 2.9999999924257273e-06, 0], 'scale': [3, 4, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961931696', 'class': 'StaticMeshActor', 'location': [-1200.000045, 1800.000021, 0], 'rotation': [0, -89.99999600000002, 0], 'scale': [3, 4, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961924688', 'class': 'StaticMeshActor', 'location': [-199.999966, 209.999986, 0], 'rotation': [0, 90.00000299999999, 0], 'scale': [6, 6, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961950718', 'class': 'StaticMeshActor', 'location': [-1800, 2000, 0], 'rotation': [0, -89.999999, 0], 'scale': [2, 36, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961930695', 'class': 'StaticMeshActor', 'location': [10, 1900, 0], 'rotation': [0, -90.00000000000001, 0], 'scale': [5, 5, 4]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961898682', 'class': 'StaticMeshActor', 'location': [-1900, 2000, 200], 'rotation': [0, -89.999999, 0], 'scale': [1, 38, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961951719', 'class': 'StaticMeshActor', 'location': [-200, 510, 0], 'rotation': [0, -9.999999974752425e-07, 0], 'scale': [4.000001, 3.9, 2]}, {'name': 'DirectionalLight_UAID_F4A475FF15A3736A02_1961932697', 'class': 'DirectionalLight', 'location': [0, 0, 920], 'rotation': [-60.77915199999994, -14.98816099999997, 25.555013999999957], 'scale': [2.5, 2.5, 2.5]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961953722', 'class': 'StaticMeshActor', 'location': [-200, -200.000014, -100], 'rotation': [0, -179.999998, 0], 'scale': [6.5, 6.5, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961934698', 'class': 'StaticMeshActor', 'location': [10, -1900, 0], 'rotation': [0, 89.999999, 0], 'scale': [5.000005, 5.000005, 4]}, {'name': 'ChaosDebugDrawActor_UAID_F4A475FF15A3736A02_1961891673', 'class': 'Actor', 'location': [0, 0, 0], 'rotation': [0, 0, 0], 'scale': [1, 1, 1]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961926690', 'class': 'StaticMeshActor', 'location': [1200.000007, -1500.000007, 0], 'rotation': [0, -89.999999, 0], 'scale': [3, 3, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961922686', 'class': 'StaticMeshActor', 'location': [200, -200.000014, 0], 'rotation': [0, -89.99999600000002, 0], 'scale': [6, 6, 2]}, {'name': 'WorldPartitionMiniMap_UAID_F4A475FF15A3736A02_1958925671', 'class': 'WorldPartitionMiniMap', 'location': [0, 0, 0], 'rotation': [0, 0, 0], 'scale': [1, 1, 1]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961962732', 'class': 'StaticMeshActor', 'location': [1500.000007, -1500, 0], 'rotation': [0, 90.000002, 0], 'scale': [6, 6, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961942708', 'class': 'StaticMeshActor', 'location': [200, 209.999986, -100], 'rotation': [0, 2.9999999924257273e-06, 0], 'scale': [6.5, 6.5, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961925689', 'class': 'StaticMeshActor', 'location': [-500, -200, 0], 'rotation': [0, 2.9999999924257273e-06, 0], 'scale': [3, 4.1, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961897681', 'class': 'StaticMeshActor', 'location': [1200.000015, -1800.000007, 0], 'rotation': [0, 90.000002, 0], 'scale': [3, 4, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961962733', 'class': 'StaticMeshActor', 'location': [1500, 1500, 0], 'rotation': [0, -179.999999, 0], 'scale': [6, 6, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961957727', 'class': 'StaticMeshActor', 'location': [-1200.000021, 1500.000021, 0], 'rotation': [0, 90.00000299999999, 0], 'scale': [3, 3, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961955724', 'class': 'StaticMeshActor', 'location': [1200, 1500, 0], 'rotation': [0, 0, 0], 'scale': [6, 3, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961940705', 'class': 'StaticMeshActor', 'location': [-200, -200, 0], 'rotation': [0, 0, 0], 'scale': [7.000001, 4.100001, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961946713', 'class': 'StaticMeshActor', 'location': [1500, 1200, 0], 'rotation': [0, 0, 0], 'scale': [3, 3, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961963734', 'class': 'StaticMeshActor', 'location': [-200, -200.000014, 0], 'rotation': [0, -179.999998, 0], 'scale': [6, 6, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961894677', 'class': 'StaticMeshActor', 'location': [-1900, -9.999908, 0], 'rotation': [0, -9.999999974752425e-07, 0], 'scale': [5, 5, 4]}, {'name': 'SkyAtmosphere_UAID_F4A475FF15A3736A02_1961927691', 'class': 'SkyAtmosphere', 'location': [0, 0, 1020], 'rotation': [0, 0, 0], 'scale': [1, 1, 1]}, {'name': 'PlayerStart_UAID_F4A475FF15A3736A02_1961960731', 'class': 'PlayerStart', 'location': [0, 0, 302.012643], 'rotation': [0, 0, 0], 'scale': [1, 1, 1]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961893676', 'class': 'StaticMeshActor', 'location': [-1900, -9.999908, 0], 'rotation': [0, -90.00000000000001, 0], 'scale': [5, 5, 4]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961944710', 'class': 'StaticMeshActor', 'location': [-1500, -1500.000014, 0], 'rotation': [0, 2.9999999924257273e-06, 0], 'scale': [6, 6, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961946712', 'class': 'StaticMeshActor', 'location': [-1900, -1900, 200], 'rotation': [0, -89.999999, 0], 'scale': [1, 38, 2]}, {'name': 'SkyLight_UAID_F4A475FF15A3736A02_1961943709', 'class': 'SkyLight', 'location': [0, 0, 690], 'rotation': [0, 0, 0], 'scale': [1, 1, 1]}, {'name': 'Floor_UAID_F4A475FF15A3736A02_1961940706', 'class': 'StaticMeshActor', 'location': [0, 0, 0], 'rotation': [0, 0, 0], 'scale': [4, 4, 1]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961899683', 'class': 'StaticMeshActor', 'location': [-1800, -1800, 0], 'rotation': [0, -89.999999, 0], 'scale': [2, 36, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961955725', 'class': 'StaticMeshActor', 'location': [1800, 1200, 0], 'rotation': [0, -179.999999, 0], 'scale': [3, 4, 2]}, {'name': 'ExponentialHeightFog_UAID_F4A475FF15A3736A02_1961936700', 'class': 'ExponentialHeightFog', 'location': [-5600, -50, -6850], 'rotation': [0, 0, 0], 'scale': [1, 1, 1]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961958729', 'class': 'StaticMeshActor', 'location': [-200, -200, 0], 'rotation': [0, -90.000002, 0], 'scale': [3, 4, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961959730', 'class': 'StaticMeshActor', 'location': [1800, -2000, 0], 'rotation': [0, 0, 0], 'scale': [2, 40, 2]}, {'name': 'PostProcessVolume_UAID_F4A475FF15A3736A02_1961895679', 'class': 'PostProcessVolume', 'location': [100, 100, 500], 'rotation': [0, 0, 0], 'scale': [1, 1, 1]}, {'name': 'AbstractNavData-Default', 'class': 'AbstractNavData', 'location': [0, 0, 0], 'rotation': [0, 0, 0], 'scale': [1, 1, 1]}, {'name': 'MyWall', 'class': 'StaticMeshActor', 'location': [500, 0, 100], 'rotation': [0, 0, 0], 'scale': [1, 1, 1]}]}}
+2025-07-23 00:14:15,834 - UnrealMCP - INFO - [editor_tools.py:35] - Complete response from Unreal: {'status': 'success', 'result': {'actors': [{'name': 'WorldSettings', 'class': 'WorldSettings', 'location': [0, 0, 0], 'rotation': [0, 0, 0], 'scale': [1, 1, 1]}, {'name': 'Brush_0', 'class': 'Brush', 'location': [0, 0, 0], 'rotation': [0, 0, 0], 'scale': [1, 1, 1]}, {'name': 'WorldDataLayers', 'class': 'WorldDataLayers', 'location': [0, 0, 0], 'rotation': [0, 0, 0], 'scale': [1, 1, 1]}, {'name': 'DefaultPhysicsVolume_0', 'class': 'DefaultPhysicsVolume', 'location': [0, 0, 0], 'rotation': [0, 0, 0], 'scale': [1, 1, 1]}, {'name': 'GameplayDebuggerPlayerManager_0', 'class': 'GameplayDebuggerPlayerManager', 'location': [0, 0, 0], 'rotation': [0, 0, 0], 'scale': [1, 1, 1]}, {'name': 'ChaosDebugDrawActor', 'class': 'Actor', 'location': [0, 0, 0], 'rotation': [0, 0, 0], 'scale': [1, 1, 1]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961941707', 'class': 'StaticMeshActor', 'location': [1500, -1200, 0], 'rotation': [0, -89.999999, 0], 'scale': [6, 3, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961895678', 'class': 'StaticMeshActor', 'location': [200, -500, 0], 'rotation': [0, -179.999999, 0], 'scale': [4.000001, 4, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961938703', 'class': 'StaticMeshActor', 'location': [-500, -200, 0], 'rotation': [0, 90.000002, 0], 'scale': [4.000001, 4, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961937702', 'class': 'StaticMeshActor', 'location': [0, -10, 200], 'rotation': [0, 0, 0], 'scale': [7, 7, 0.1]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961939704', 'class': 'StaticMeshActor', 'location': [200, -200.000014, -100], 'rotation': [0, -89.99999600000002, 0], 'scale': [6.5, 6.5, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961929694', 'class': 'StaticMeshActor', 'location': [500, 200, 0], 'rotation': [0, -90.00000000000001, 0], 'scale': [4.000001, 4, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961928692', 'class': 'StaticMeshActor', 'location': [0, 0, 0], 'rotation': [0, 0, 0], 'scale': [400, 400, 400]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961947714', 'class': 'StaticMeshActor', 'location': [-1500, 1200, 0], 'rotation': [0, -179.999995, 0], 'scale': [3, 4, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961896680', 'class': 'StaticMeshActor', 'location': [-1500.000021, 1500, 0], 'rotation': [0, -89.99999600000002, 0], 'scale': [6, 6, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961964736', 'class': 'StaticMeshActor', 'location': [-1200, -1500, 0], 'rotation': [0, -179.999998, 0], 'scale': [6, 3, 2]}, {'name': 'VolumetricCloud_UAID_F4A475FF15A3736A02_1961900685', 'class': 'VolumetricCloud', 'location': [0, 0, 820], 'rotation': [0, 0, 0], 'scale': [1, 1, 1]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961937701', 'class': 'StaticMeshActor', 'location': [1900, -10, 0], 'rotation': [0, 89.999999, 0], 'scale': [5, 5, 4]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961899684', 'class': 'StaticMeshActor', 'location': [200, 209.999986, 0], 'rotation': [0, 2.9999999924257273e-06, 0], 'scale': [6, 6, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961949717', 'class': 'StaticMeshActor', 'location': [1900, -10, 0], 'rotation': [0, 179.999998, 0], 'scale': [5, 5, 4]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961952720', 'class': 'StaticMeshActor', 'location': [200, 210, 0], 'rotation': [0, 89.999999, 0], 'scale': [3, 4, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961923687', 'class': 'StaticMeshActor', 'location': [10, -1900, 0], 'rotation': [0, 0, 0], 'scale': [5.000005, 5.000005, 4]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961892675', 'class': 'StaticMeshActor', 'location': [-1500, 1200, 0], 'rotation': [0, 90.00000299999999, 0], 'scale': [6, 3, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961948715', 'class': 'StaticMeshActor', 'location': [10, 1900, 0], 'rotation': [0, -179.999999, 0], 'scale': [5, 5, 4]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961945711', 'class': 'StaticMeshActor', 'location': [-2000, -2000, 0], 'rotation': [0, 0, 0], 'scale': [2, 40, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961929693', 'class': 'StaticMeshActor', 'location': [-2000, -2000, 200], 'rotation': [0, 0, 0], 'scale': [1, 40, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961952721', 'class': 'StaticMeshActor', 'location': [1200, 1500, 0], 'rotation': [0, 90.000002, 0], 'scale': [3, 4, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961956726', 'class': 'StaticMeshActor', 'location': [1900, -2000, 200], 'rotation': [0, 0, 0], 'scale': [1, 40, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961935699', 'class': 'StaticMeshActor', 'location': [-199.999966, 209.999986, -100], 'rotation': [0, 90.00000299999999, 0], 'scale': [6.5, 6.5, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961957728', 'class': 'StaticMeshActor', 'location': [-1200, -1500, 0], 'rotation': [0, -89.99999600000002, 0], 'scale': [3, 4, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961891674', 'class': 'StaticMeshActor', 'location': [1500, -1200, 0], 'rotation': [0, 2.9999999924257273e-06, 0], 'scale': [3, 4, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961949716', 'class': 'StaticMeshActor', 'location': [-1500.000014, -1200.000014, 0], 'rotation': [0, -179.999998, 0], 'scale': [3, 3, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961954723', 'class': 'StaticMeshActor', 'location': [-1800.000014, -1200.00003, 0], 'rotation': [0, 2.9999999924257273e-06, 0], 'scale': [3, 4, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961931696', 'class': 'StaticMeshActor', 'location': [-1200.000045, 1800.000021, 0], 'rotation': [0, -89.99999600000002, 0], 'scale': [3, 4, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961924688', 'class': 'StaticMeshActor', 'location': [-199.999966, 209.999986, 0], 'rotation': [0, 90.00000299999999, 0], 'scale': [6, 6, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961950718', 'class': 'StaticMeshActor', 'location': [-1800, 2000, 0], 'rotation': [0, -89.999999, 0], 'scale': [2, 36, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961930695', 'class': 'StaticMeshActor', 'location': [10, 1900, 0], 'rotation': [0, -90.00000000000001, 0], 'scale': [5, 5, 4]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961898682', 'class': 'StaticMeshActor', 'location': [-1900, 2000, 200], 'rotation': [0, -89.999999, 0], 'scale': [1, 38, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961951719', 'class': 'StaticMeshActor', 'location': [-200, 510, 0], 'rotation': [0, -9.999999974752425e-07, 0], 'scale': [4.000001, 3.9, 2]}, {'name': 'DirectionalLight_UAID_F4A475FF15A3736A02_1961932697', 'class': 'DirectionalLight', 'location': [0, 0, 920], 'rotation': [-60.77915199999994, -14.98816099999997, 25.555013999999957], 'scale': [2.5, 2.5, 2.5]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961953722', 'class': 'StaticMeshActor', 'location': [-200, -200.000014, -100], 'rotation': [0, -179.999998, 0], 'scale': [6.5, 6.5, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961934698', 'class': 'StaticMeshActor', 'location': [10, -1900, 0], 'rotation': [0, 89.999999, 0], 'scale': [5.000005, 5.000005, 4]}, {'name': 'ChaosDebugDrawActor_UAID_F4A475FF15A3736A02_1961891673', 'class': 'Actor', 'location': [0, 0, 0], 'rotation': [0, 0, 0], 'scale': [1, 1, 1]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961926690', 'class': 'StaticMeshActor', 'location': [1200.000007, -1500.000007, 0], 'rotation': [0, -89.999999, 0], 'scale': [3, 3, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961922686', 'class': 'StaticMeshActor', 'location': [200, -200.000014, 0], 'rotation': [0, -89.99999600000002, 0], 'scale': [6, 6, 2]}, {'name': 'WorldPartitionMiniMap_UAID_F4A475FF15A3736A02_1958925671', 'class': 'WorldPartitionMiniMap', 'location': [0, 0, 0], 'rotation': [0, 0, 0], 'scale': [1, 1, 1]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961962732', 'class': 'StaticMeshActor', 'location': [1500.000007, -1500, 0], 'rotation': [0, 90.000002, 0], 'scale': [6, 6, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961942708', 'class': 'StaticMeshActor', 'location': [200, 209.999986, -100], 'rotation': [0, 2.9999999924257273e-06, 0], 'scale': [6.5, 6.5, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961925689', 'class': 'StaticMeshActor', 'location': [-500, -200, 0], 'rotation': [0, 2.9999999924257273e-06, 0], 'scale': [3, 4.1, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961897681', 'class': 'StaticMeshActor', 'location': [1200.000015, -1800.000007, 0], 'rotation': [0, 90.000002, 0], 'scale': [3, 4, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961962733', 'class': 'StaticMeshActor', 'location': [1500, 1500, 0], 'rotation': [0, -179.999999, 0], 'scale': [6, 6, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961957727', 'class': 'StaticMeshActor', 'location': [-1200.000021, 1500.000021, 0], 'rotation': [0, 90.00000299999999, 0], 'scale': [3, 3, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961955724', 'class': 'StaticMeshActor', 'location': [1200, 1500, 0], 'rotation': [0, 0, 0], 'scale': [6, 3, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961940705', 'class': 'StaticMeshActor', 'location': [-200, -200, 0], 'rotation': [0, 0, 0], 'scale': [7.000001, 4.100001, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961946713', 'class': 'StaticMeshActor', 'location': [1500, 1200, 0], 'rotation': [0, 0, 0], 'scale': [3, 3, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961963734', 'class': 'StaticMeshActor', 'location': [-200, -200.000014, 0], 'rotation': [0, -179.999998, 0], 'scale': [6, 6, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961894677', 'class': 'StaticMeshActor', 'location': [-1900, -9.999908, 0], 'rotation': [0, -9.999999974752425e-07, 0], 'scale': [5, 5, 4]}, {'name': 'SkyAtmosphere_UAID_F4A475FF15A3736A02_1961927691', 'class': 'SkyAtmosphere', 'location': [0, 0, 1020], 'rotation': [0, 0, 0], 'scale': [1, 1, 1]}, {'name': 'PlayerStart_UAID_F4A475FF15A3736A02_1961960731', 'class': 'PlayerStart', 'location': [0, 0, 302.012643], 'rotation': [0, 0, 0], 'scale': [1, 1, 1]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961893676', 'class': 'StaticMeshActor', 'location': [-1900, -9.999908, 0], 'rotation': [0, -90.00000000000001, 0], 'scale': [5, 5, 4]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961944710', 'class': 'StaticMeshActor', 'location': [-1500, -1500.000014, 0], 'rotation': [0, 2.9999999924257273e-06, 0], 'scale': [6, 6, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961946712', 'class': 'StaticMeshActor', 'location': [-1900, -1900, 200], 'rotation': [0, -89.999999, 0], 'scale': [1, 38, 2]}, {'name': 'SkyLight_UAID_F4A475FF15A3736A02_1961943709', 'class': 'SkyLight', 'location': [0, 0, 690], 'rotation': [0, 0, 0], 'scale': [1, 1, 1]}, {'name': 'Floor_UAID_F4A475FF15A3736A02_1961940706', 'class': 'StaticMeshActor', 'location': [0, 0, 0], 'rotation': [0, 0, 0], 'scale': [4, 4, 1]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961899683', 'class': 'StaticMeshActor', 'location': [-1800, -1800, 0], 'rotation': [0, -89.999999, 0], 'scale': [2, 36, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961955725', 'class': 'StaticMeshActor', 'location': [1800, 1200, 0], 'rotation': [0, -179.999999, 0], 'scale': [3, 4, 2]}, {'name': 'ExponentialHeightFog_UAID_F4A475FF15A3736A02_1961936700', 'class': 'ExponentialHeightFog', 'location': [-5600, -50, -6850], 'rotation': [0, 0, 0], 'scale': [1, 1, 1]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961958729', 'class': 'StaticMeshActor', 'location': [-200, -200, 0], 'rotation': [0, -90.000002, 0], 'scale': [3, 4, 2]}, {'name': 'StaticMeshActor_UAID_F4A475FF15A3736A02_1961959730', 'class': 'StaticMeshActor', 'location': [1800, -2000, 0], 'rotation': [0, 0, 0], 'scale': [2, 40, 2]}, {'name': 'PostProcessVolume_UAID_F4A475FF15A3736A02_1961895679', 'class': 'PostProcessVolume', 'location': [100, 100, 500], 'rotation': [0, 0, 0], 'scale': [1, 1, 1]}, {'name': 'AbstractNavData-Default', 'class': 'AbstractNavData', 'location': [0, 0, 0], 'rotation': [0, 0, 0], 'scale': [1, 1, 1]}, {'name': 'MyWall', 'class': 'StaticMeshActor', 'location': [500, 0, 100], 'rotation': [0, 0, 0], 'scale': [1, 1, 1]}]}}
+2025-07-23 00:14:15,834 - UnrealMCP - INFO - [editor_tools.py:40] - Found 72 actors in level
+2025-07-23 00:14:15,836 - mcp.server.lowlevel.server - DEBUG - [server.py:668] - Response sent
+2025-07-23 00:14:34,444 - mcp.server.lowlevel.server - DEBUG - [server.py:588] - Received message: <mcp.shared.session.RequestResponder object at 0x000002C776E53710>
+2025-07-23 00:14:34,444 - mcp.server.lowlevel.server - INFO - [server.py:625] - Processing request of type CallToolRequest
+2025-07-23 00:14:34,444 - mcp.server.lowlevel.server - DEBUG - [server.py:627] - Dispatching request of type CallToolRequest
+2025-07-23 00:14:34,444 - UnrealMCP - WARNING - [unreal_mcp_server.py:222] - Existing connection failed: 'NoneType' object has no attribute 'sendall'
+2025-07-23 00:14:34,444 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:14:34,445 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:14:34,445 - UnrealMCP - INFO - [unreal_mcp_server.py:231] - Successfully reconnected to Unreal Engine
+2025-07-23 00:14:34,445 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:14:34,445 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:14:34,446 - UnrealMCP - INFO - [unreal_mcp_server.py:151] - Sending command: {"type": "create_blueprint", "params": {"name": "BP_CharacterWithLogging", "parent_class": "BP_ThirdPersonCharacter"}}
+2025-07-23 00:14:34,641 - UnrealMCP - INFO - [unreal_mcp_server.py:101] - Received complete response (139 bytes)
+2025-07-23 00:14:34,641 - UnrealMCP - INFO - [unreal_mcp_server.py:159] - Complete response from Unreal: {'status': 'success', 'result': {'name': 'BP_CharacterWithLogging', 'path': '/Game/Blueprints/BP_CharacterWithLogging'}}
+2025-07-23 00:14:34,641 - UnrealMCP - INFO - [blueprint_tools.py:42] - Blueprint creation response: {'status': 'success', 'result': {'name': 'BP_CharacterWithLogging', 'path': '/Game/Blueprints/BP_CharacterWithLogging'}}
+2025-07-23 00:14:34,642 - mcp.server.lowlevel.server - DEBUG - [server.py:668] - Response sent
+2025-07-23 00:14:49,876 - mcp.server.lowlevel.server - DEBUG - [server.py:588] - Received message: <mcp.shared.session.RequestResponder object at 0x000002C775D337D0>
+2025-07-23 00:14:49,877 - mcp.server.lowlevel.server - INFO - [server.py:625] - Processing request of type CallToolRequest
+2025-07-23 00:14:49,877 - mcp.server.lowlevel.server - DEBUG - [server.py:627] - Dispatching request of type CallToolRequest
+2025-07-23 00:14:49,877 - UnrealMCP - WARNING - [unreal_mcp_server.py:222] - Existing connection failed: 'NoneType' object has no attribute 'sendall'
+2025-07-23 00:14:49,877 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:14:49,878 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:14:49,878 - UnrealMCP - INFO - [unreal_mcp_server.py:231] - Successfully reconnected to Unreal Engine
+2025-07-23 00:14:49,878 - UnrealMCP - INFO - [node_tools.py:56] - Adding event node 'ReceiveHit' to blueprint 'BP_CharacterWithLogging'
+2025-07-23 00:14:49,878 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:14:49,878 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:14:49,878 - UnrealMCP - INFO - [unreal_mcp_server.py:151] - Sending command: {"type": "add_blueprint_event_node", "params": {"blueprint_name": "BP_CharacterWithLogging", "event_name": "ReceiveHit", "node_position": [0, 0]}}
+2025-07-23 00:14:50,044 - UnrealMCP - INFO - [unreal_mcp_server.py:101] - Received complete response (96 bytes)
+2025-07-23 00:14:50,045 - UnrealMCP - INFO - [unreal_mcp_server.py:159] - Complete response from Unreal: {'status': 'success', 'result': {'node_id': '00000000000000000000000000000000'}}
+2025-07-23 00:14:50,045 - UnrealMCP - INFO - [node_tools.py:63] - Event node creation response: {'status': 'success', 'result': {'node_id': '00000000000000000000000000000000'}}
+2025-07-23 00:14:50,046 - mcp.server.lowlevel.server - DEBUG - [server.py:668] - Response sent
+2025-07-23 00:14:50,047 - mcp.server.lowlevel.server - DEBUG - [server.py:588] - Received message: <mcp.shared.session.RequestResponder object at 0x000002C775CDA6C0>
+2025-07-23 00:14:50,047 - mcp.server.lowlevel.server - INFO - [server.py:625] - Processing request of type CallToolRequest
+2025-07-23 00:14:50,047 - mcp.server.lowlevel.server - DEBUG - [server.py:627] - Dispatching request of type CallToolRequest
+2025-07-23 00:14:50,047 - UnrealMCP - WARNING - [unreal_mcp_server.py:222] - Existing connection failed: 'NoneType' object has no attribute 'sendall'
+2025-07-23 00:14:50,047 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:14:50,047 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:14:50,047 - UnrealMCP - INFO - [unreal_mcp_server.py:231] - Successfully reconnected to Unreal Engine
+2025-07-23 00:14:50,047 - UnrealMCP - INFO - [node_tools.py:415] - Finding nodes in blueprint 'BP_CharacterWithLogging'
+2025-07-23 00:14:50,047 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:14:50,048 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:14:50,048 - UnrealMCP - INFO - [unreal_mcp_server.py:151] - Sending command: {"type": "find_blueprint_nodes", "params": {"blueprint_name": "BP_CharacterWithLogging", "node_type": null, "event_type": "ReceiveHit"}}
+2025-07-23 00:14:50,248 - UnrealMCP - INFO - [unreal_mcp_server.py:101] - Received complete response (68 bytes)
+2025-07-23 00:14:50,248 - UnrealMCP - INFO - [unreal_mcp_server.py:159] - Complete response from Unreal: {'status': 'error', 'error': "Missing 'node_type' parameter"}
+2025-07-23 00:14:50,248 - UnrealMCP - ERROR - [unreal_mcp_server.py:164] - Unreal error (status=error): Missing 'node_type' parameter
+2025-07-23 00:14:50,248 - UnrealMCP - INFO - [node_tools.py:422] - Node find response: {'status': 'error', 'error': "Missing 'node_type' parameter"}
+2025-07-23 00:14:50,249 - mcp.server.lowlevel.server - DEBUG - [server.py:668] - Response sent
+2025-07-23 00:18:27,646 - mcp.server.lowlevel.server - DEBUG - [server.py:588] - Received message: <mcp.shared.session.RequestResponder object at 0x000002C776FCE8A0>
+2025-07-23 00:18:27,646 - mcp.server.lowlevel.server - INFO - [server.py:625] - Processing request of type CallToolRequest
+2025-07-23 00:18:27,646 - mcp.server.lowlevel.server - DEBUG - [server.py:627] - Dispatching request of type CallToolRequest
+2025-07-23 00:18:27,646 - UnrealMCP - WARNING - [unreal_mcp_server.py:222] - Existing connection failed: 'NoneType' object has no attribute 'sendall'
+2025-07-23 00:18:27,646 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:18:27,647 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:18:27,647 - UnrealMCP - INFO - [unreal_mcp_server.py:231] - Successfully reconnected to Unreal Engine
+2025-07-23 00:18:27,647 - UnrealMCP - INFO - [node_tools.py:415] - Finding nodes in blueprint 'BP_CharacterWithLogging'
+2025-07-23 00:18:27,647 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:18:27,648 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:18:27,648 - UnrealMCP - INFO - [unreal_mcp_server.py:151] - Sending command: {"type": "find_blueprint_nodes", "params": {"blueprint_name": "BP_CharacterWithLogging", "node_type": "Event", "event_type": "ReceiveHit"}}
+2025-07-23 00:18:27,769 - UnrealMCP - INFO - [unreal_mcp_server.py:101] - Received complete response (91 bytes)
+2025-07-23 00:18:27,769 - UnrealMCP - INFO - [unreal_mcp_server.py:159] - Complete response from Unreal: {'status': 'error', 'error': "Missing 'event_name' parameter for Event node search"}
+2025-07-23 00:18:27,769 - UnrealMCP - ERROR - [unreal_mcp_server.py:164] - Unreal error (status=error): Missing 'event_name' parameter for Event node search
+2025-07-23 00:18:27,769 - UnrealMCP - INFO - [node_tools.py:422] - Node find response: {'status': 'error', 'error': "Missing 'event_name' parameter for Event node search"}
+2025-07-23 00:18:27,770 - mcp.server.lowlevel.server - DEBUG - [server.py:668] - Response sent
+2025-07-23 00:18:35,026 - mcp.server.lowlevel.server - DEBUG - [server.py:588] - Received message: <mcp.shared.session.RequestResponder object at 0x000002C776F8B710>
+2025-07-23 00:18:35,026 - mcp.server.lowlevel.server - INFO - [server.py:625] - Processing request of type CallToolRequest
+2025-07-23 00:18:35,026 - mcp.server.lowlevel.server - DEBUG - [server.py:627] - Dispatching request of type CallToolRequest
+2025-07-23 00:18:35,026 - UnrealMCP - WARNING - [unreal_mcp_server.py:222] - Existing connection failed: 'NoneType' object has no attribute 'sendall'
+2025-07-23 00:18:35,026 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:18:35,027 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:18:35,027 - UnrealMCP - INFO - [unreal_mcp_server.py:231] - Successfully reconnected to Unreal Engine
+2025-07-23 00:18:35,027 - UnrealMCP - INFO - [node_tools.py:415] - Finding nodes in blueprint 'BP_CharacterWithLogging'
+2025-07-23 00:18:35,027 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:18:35,027 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:18:35,027 - UnrealMCP - INFO - [unreal_mcp_server.py:151] - Sending command: {"type": "find_blueprint_nodes", "params": {"blueprint_name": "BP_CharacterWithLogging", "node_type": "Event", "event_type": null}}
+2025-07-23 00:18:35,207 - UnrealMCP - INFO - [unreal_mcp_server.py:101] - Received complete response (91 bytes)
+2025-07-23 00:18:35,207 - UnrealMCP - INFO - [unreal_mcp_server.py:159] - Complete response from Unreal: {'status': 'error', 'error': "Missing 'event_name' parameter for Event node search"}
+2025-07-23 00:18:35,207 - UnrealMCP - ERROR - [unreal_mcp_server.py:164] - Unreal error (status=error): Missing 'event_name' parameter for Event node search
+2025-07-23 00:18:35,207 - UnrealMCP - INFO - [node_tools.py:422] - Node find response: {'status': 'error', 'error': "Missing 'event_name' parameter for Event node search"}
+2025-07-23 00:18:35,208 - mcp.server.lowlevel.server - DEBUG - [server.py:668] - Response sent
+2025-07-23 00:18:43,783 - mcp.server.lowlevel.server - DEBUG - [server.py:588] - Received message: <mcp.shared.session.RequestResponder object at 0x000002C776F88EF0>
+2025-07-23 00:18:43,784 - mcp.server.lowlevel.server - INFO - [server.py:625] - Processing request of type CallToolRequest
+2025-07-23 00:18:43,784 - mcp.server.lowlevel.server - DEBUG - [server.py:627] - Dispatching request of type CallToolRequest
+2025-07-23 00:18:43,784 - UnrealMCP - WARNING - [unreal_mcp_server.py:222] - Existing connection failed: 'NoneType' object has no attribute 'sendall'
+2025-07-23 00:18:43,784 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:18:43,784 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:18:43,785 - UnrealMCP - INFO - [unreal_mcp_server.py:231] - Successfully reconnected to Unreal Engine
+2025-07-23 00:18:43,785 - UnrealMCP - INFO - [node_tools.py:415] - Finding nodes in blueprint 'BP_CharacterWithLogging'
+2025-07-23 00:18:43,785 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:18:43,785 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:18:43,785 - UnrealMCP - INFO - [unreal_mcp_server.py:151] - Sending command: {"type": "find_blueprint_nodes", "params": {"blueprint_name": "BP_CharacterWithLogging", "node_type": "Event", "event_type": null}}
+2025-07-23 00:18:43,975 - UnrealMCP - INFO - [unreal_mcp_server.py:101] - Received complete response (91 bytes)
+2025-07-23 00:18:43,975 - UnrealMCP - INFO - [unreal_mcp_server.py:159] - Complete response from Unreal: {'status': 'error', 'error': "Missing 'event_name' parameter for Event node search"}
+2025-07-23 00:18:43,975 - UnrealMCP - ERROR - [unreal_mcp_server.py:164] - Unreal error (status=error): Missing 'event_name' parameter for Event node search
+2025-07-23 00:18:43,975 - UnrealMCP - INFO - [node_tools.py:422] - Node find response: {'status': 'error', 'error': "Missing 'event_name' parameter for Event node search"}
+2025-07-23 00:18:43,976 - mcp.server.lowlevel.server - DEBUG - [server.py:668] - Response sent
+2025-07-23 00:18:51,852 - mcp.server.lowlevel.server - DEBUG - [server.py:588] - Received message: <mcp.shared.session.RequestResponder object at 0x000002C776F88E90>
+2025-07-23 00:18:51,853 - mcp.server.lowlevel.server - INFO - [server.py:625] - Processing request of type CallToolRequest
+2025-07-23 00:18:51,853 - mcp.server.lowlevel.server - DEBUG - [server.py:627] - Dispatching request of type CallToolRequest
+2025-07-23 00:18:51,853 - UnrealMCP - WARNING - [unreal_mcp_server.py:222] - Existing connection failed: 'NoneType' object has no attribute 'sendall'
+2025-07-23 00:18:51,853 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:18:51,854 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:18:51,854 - UnrealMCP - INFO - [unreal_mcp_server.py:231] - Successfully reconnected to Unreal Engine
+2025-07-23 00:18:51,854 - UnrealMCP - INFO - [node_tools.py:166] - Adding function node 'PrintString' to blueprint 'BP_CharacterWithLogging'
+2025-07-23 00:18:51,854 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:18:51,854 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:18:51,854 - UnrealMCP - INFO - [unreal_mcp_server.py:151] - Sending command: {"type": "add_blueprint_function_node", "params": {"blueprint_name": "BP_CharacterWithLogging", "target": "self", "function_name": "PrintString", "params": "InString=Hit Wall!", "node_position": [0, 0]}}
+2025-07-23 00:18:52,042 - UnrealMCP - INFO - [unreal_mcp_server.py:101] - Received complete response (85 bytes)
+2025-07-23 00:18:52,042 - UnrealMCP - INFO - [unreal_mcp_server.py:159] - Complete response from Unreal: {'status': 'error', 'error': 'Function not found: PrintString in target self'}
+2025-07-23 00:18:52,042 - UnrealMCP - ERROR - [unreal_mcp_server.py:164] - Unreal error (status=error): Function not found: PrintString in target self
+2025-07-23 00:18:52,043 - UnrealMCP - INFO - [node_tools.py:173] - Function node creation response: {'status': 'error', 'error': 'Function not found: PrintString in target self'}
+2025-07-23 00:18:52,044 - mcp.server.lowlevel.server - DEBUG - [server.py:668] - Response sent
+2025-07-23 00:19:00,959 - mcp.server.lowlevel.server - DEBUG - [server.py:588] - Received message: <mcp.shared.session.RequestResponder object at 0x000002C775D337D0>
+2025-07-23 00:19:00,959 - mcp.server.lowlevel.server - INFO - [server.py:625] - Processing request of type CallToolRequest
+2025-07-23 00:19:00,959 - mcp.server.lowlevel.server - DEBUG - [server.py:627] - Dispatching request of type CallToolRequest
+2025-07-23 00:19:00,959 - UnrealMCP - WARNING - [unreal_mcp_server.py:222] - Existing connection failed: 'NoneType' object has no attribute 'sendall'
+2025-07-23 00:19:00,959 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:19:00,960 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:19:00,960 - UnrealMCP - INFO - [unreal_mcp_server.py:231] - Successfully reconnected to Unreal Engine
+2025-07-23 00:19:00,960 - UnrealMCP - INFO - [node_tools.py:166] - Adding function node 'PrintString' to blueprint 'BP_CharacterWithLogging'
+2025-07-23 00:19:00,960 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:19:00,960 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:19:00,960 - UnrealMCP - INFO - [unreal_mcp_server.py:151] - Sending command: {"type": "add_blueprint_function_node", "params": {"blueprint_name": "BP_CharacterWithLogging", "target": "KismetSystemLibrary", "function_name": "PrintString", "params": "InString=Hit Wall!", "node_position": [0, 0]}}
+2025-07-23 00:19:01,107 - UnrealMCP - INFO - [unreal_mcp_server.py:101] - Received complete response (96 bytes)
+2025-07-23 00:19:01,107 - UnrealMCP - INFO - [unreal_mcp_server.py:159] - Complete response from Unreal: {'status': 'success', 'result': {'node_id': '94B9804A4B681397FF1F109077984E01'}}
+2025-07-23 00:19:01,107 - UnrealMCP - INFO - [node_tools.py:173] - Function node creation response: {'status': 'success', 'result': {'node_id': '94B9804A4B681397FF1F109077984E01'}}
+2025-07-23 00:19:01,109 - mcp.server.lowlevel.server - DEBUG - [server.py:668] - Response sent
+2025-07-23 00:19:10,769 - mcp.server.lowlevel.server - DEBUG - [server.py:588] - Received message: <mcp.shared.session.RequestResponder object at 0x000002C776FCED80>
+2025-07-23 00:19:10,769 - mcp.server.lowlevel.server - INFO - [server.py:625] - Processing request of type CallToolRequest
+2025-07-23 00:19:10,769 - mcp.server.lowlevel.server - DEBUG - [server.py:627] - Dispatching request of type CallToolRequest
+2025-07-23 00:19:10,769 - UnrealMCP - WARNING - [unreal_mcp_server.py:222] - Existing connection failed: 'NoneType' object has no attribute 'sendall'
+2025-07-23 00:19:10,769 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:19:10,769 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:19:10,769 - UnrealMCP - INFO - [unreal_mcp_server.py:231] - Successfully reconnected to Unreal Engine
+2025-07-23 00:19:10,769 - UnrealMCP - INFO - [node_tools.py:415] - Finding nodes in blueprint 'BP_CharacterWithLogging'
+2025-07-23 00:19:10,770 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:19:10,770 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:19:10,770 - UnrealMCP - INFO - [unreal_mcp_server.py:151] - Sending command: {"type": "find_blueprint_nodes", "params": {"blueprint_name": "BP_CharacterWithLogging", "node_type": "Event", "event_type": null}}
+2025-07-23 00:19:10,965 - UnrealMCP - INFO - [unreal_mcp_server.py:101] - Received complete response (91 bytes)
+2025-07-23 00:19:10,965 - UnrealMCP - INFO - [unreal_mcp_server.py:159] - Complete response from Unreal: {'status': 'error', 'error': "Missing 'event_name' parameter for Event node search"}
+2025-07-23 00:19:10,965 - UnrealMCP - ERROR - [unreal_mcp_server.py:164] - Unreal error (status=error): Missing 'event_name' parameter for Event node search
+2025-07-23 00:19:10,966 - UnrealMCP - INFO - [node_tools.py:422] - Node find response: {'status': 'error', 'error': "Missing 'event_name' parameter for Event node search"}
+2025-07-23 00:19:10,967 - mcp.server.lowlevel.server - DEBUG - [server.py:668] - Response sent
+2025-07-23 00:19:10,967 - mcp.server.lowlevel.server - DEBUG - [server.py:588] - Received message: <mcp.shared.session.RequestResponder object at 0x000002C776FCF0E0>
+2025-07-23 00:19:10,967 - mcp.server.lowlevel.server - INFO - [server.py:625] - Processing request of type CallToolRequest
+2025-07-23 00:19:10,967 - mcp.server.lowlevel.server - DEBUG - [server.py:627] - Dispatching request of type CallToolRequest
+2025-07-23 00:19:10,967 - UnrealMCP - WARNING - [unreal_mcp_server.py:222] - Existing connection failed: 'NoneType' object has no attribute 'sendall'
+2025-07-23 00:19:10,967 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:19:10,968 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:19:10,968 - UnrealMCP - INFO - [unreal_mcp_server.py:231] - Successfully reconnected to Unreal Engine
+2025-07-23 00:19:10,968 - UnrealMCP - INFO - [node_tools.py:415] - Finding nodes in blueprint 'BP_CharacterWithLogging'
+2025-07-23 00:19:10,968 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:19:10,968 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:19:10,968 - UnrealMCP - INFO - [unreal_mcp_server.py:151] - Sending command: {"type": "find_blueprint_nodes", "params": {"blueprint_name": "BP_CharacterWithLogging", "node_type": "Function", "event_type": null}}
+2025-07-23 00:19:11,177 - UnrealMCP - INFO - [unreal_mcp_server.py:101] - Received complete response (67 bytes)
+2025-07-23 00:19:11,177 - UnrealMCP - INFO - [unreal_mcp_server.py:159] - Complete response from Unreal: {'status': 'success', 'result': {'node_guids': []}}
+2025-07-23 00:19:11,177 - UnrealMCP - INFO - [node_tools.py:422] - Node find response: {'status': 'success', 'result': {'node_guids': []}}
+2025-07-23 00:19:11,179 - mcp.server.lowlevel.server - DEBUG - [server.py:668] - Response sent
+2025-07-23 00:19:21,318 - mcp.server.lowlevel.server - DEBUG - [server.py:588] - Received message: <mcp.shared.session.RequestResponder object at 0x000002C775D337D0>
+2025-07-23 00:19:21,319 - mcp.server.lowlevel.server - INFO - [server.py:625] - Processing request of type CallToolRequest
+2025-07-23 00:19:21,319 - mcp.server.lowlevel.server - DEBUG - [server.py:627] - Dispatching request of type CallToolRequest
+2025-07-23 00:19:21,319 - UnrealMCP - WARNING - [unreal_mcp_server.py:222] - Existing connection failed: 'NoneType' object has no attribute 'sendall'
+2025-07-23 00:19:21,319 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:19:21,319 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:19:21,319 - UnrealMCP - INFO - [unreal_mcp_server.py:231] - Successfully reconnected to Unreal Engine
+2025-07-23 00:19:21,319 - UnrealMCP - INFO - [blueprint_tools.py:271] - Compiling blueprint: BP_CharacterWithLogging
+2025-07-23 00:19:21,319 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:19:21,320 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:19:21,320 - UnrealMCP - INFO - [unreal_mcp_server.py:151] - Sending command: {"type": "compile_blueprint", "params": {"blueprint_name": "BP_CharacterWithLogging"}}
+2025-07-23 00:19:21,491 - UnrealMCP - INFO - [unreal_mcp_server.py:101] - Received complete response (105 bytes)
+2025-07-23 00:19:21,493 - UnrealMCP - INFO - [unreal_mcp_server.py:159] - Complete response from Unreal: {'status': 'success', 'result': {'name': 'BP_CharacterWithLogging', 'compiled': True}}
+2025-07-23 00:19:21,493 - UnrealMCP - INFO - [blueprint_tools.py:278] - Compile blueprint response: {'status': 'success', 'result': {'name': 'BP_CharacterWithLogging', 'compiled': True}}
+2025-07-23 00:19:21,494 - mcp.server.lowlevel.server - DEBUG - [server.py:668] - Response sent
+2025-07-23 00:19:21,495 - mcp.server.lowlevel.server - DEBUG - [server.py:588] - Received message: <mcp.shared.session.RequestResponder object at 0x000002C775CDA6C0>
+2025-07-23 00:19:21,495 - mcp.server.lowlevel.server - INFO - [server.py:625] - Processing request of type CallToolRequest
+2025-07-23 00:19:21,495 - mcp.server.lowlevel.server - DEBUG - [server.py:627] - Dispatching request of type CallToolRequest
+2025-07-23 00:19:21,495 - UnrealMCP - WARNING - [unreal_mcp_server.py:222] - Existing connection failed: 'NoneType' object has no attribute 'sendall'
+2025-07-23 00:19:21,495 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:19:21,496 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:19:21,496 - UnrealMCP - INFO - [unreal_mcp_server.py:231] - Successfully reconnected to Unreal Engine
+2025-07-23 00:19:21,496 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:19:21,496 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:19:21,496 - UnrealMCP - INFO - [unreal_mcp_server.py:151] - Sending command: {"type": "set_actor_property", "params": {"name": "BP_ThirdPersonGameMode", "property_name": "DefaultPawnClass", "property_value": "Blueprint'\"/Game/Blueprints/BP_CharacterWithLogging.BP_CharacterWithLogging_C\"'"}}
+2025-07-23 00:19:21,703 - UnrealMCP - INFO - [unreal_mcp_server.py:101] - Received complete response (78 bytes)
+2025-07-23 00:19:21,703 - UnrealMCP - INFO - [unreal_mcp_server.py:159] - Complete response from Unreal: {'status': 'error', 'error': 'Actor not found: BP_ThirdPersonGameMode'}
+2025-07-23 00:19:21,703 - UnrealMCP - ERROR - [unreal_mcp_server.py:164] - Unreal error (status=error): Actor not found: BP_ThirdPersonGameMode
+2025-07-23 00:19:21,703 - UnrealMCP - INFO - [editor_tools.py:254] - Set actor property response: {'status': 'error', 'error': 'Actor not found: BP_ThirdPersonGameMode'}
+2025-07-23 00:19:21,705 - mcp.server.lowlevel.server - DEBUG - [server.py:668] - Response sent
+2025-07-23 00:19:29,526 - mcp.server.lowlevel.server - DEBUG - [server.py:588] - Received message: <mcp.shared.session.RequestResponder object at 0x000002C775960D70>
+2025-07-23 00:19:29,526 - mcp.server.lowlevel.server - INFO - [server.py:625] - Processing request of type CallToolRequest
+2025-07-23 00:19:29,526 - mcp.server.lowlevel.server - DEBUG - [server.py:627] - Dispatching request of type CallToolRequest
+2025-07-23 00:19:29,527 - UnrealMCP - WARNING - [unreal_mcp_server.py:222] - Existing connection failed: 'NoneType' object has no attribute 'sendall'
+2025-07-23 00:19:29,527 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:19:29,527 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:19:29,527 - UnrealMCP - INFO - [unreal_mcp_server.py:231] - Successfully reconnected to Unreal Engine
+2025-07-23 00:19:29,527 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:19:29,527 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:19:29,527 - UnrealMCP - INFO - [unreal_mcp_server.py:151] - Sending command: {"type": "get_actor_properties", "params": {"name": "BP_ThirdPersonGameMode_C_0"}}
+2025-07-23 00:19:29,650 - UnrealMCP - INFO - [unreal_mcp_server.py:101] - Received complete response (82 bytes)
+2025-07-23 00:19:29,650 - UnrealMCP - INFO - [unreal_mcp_server.py:159] - Complete response from Unreal: {'status': 'error', 'error': 'Actor not found: BP_ThirdPersonGameMode_C_0'}
+2025-07-23 00:19:29,650 - UnrealMCP - ERROR - [unreal_mcp_server.py:164] - Unreal error (status=error): Actor not found: BP_ThirdPersonGameMode_C_0
+2025-07-23 00:19:29,651 - mcp.server.lowlevel.server - DEBUG - [server.py:668] - Response sent
+2025-07-23 00:20:07,144 - mcp.server.lowlevel.server - DEBUG - [server.py:588] - Received message: <mcp.shared.session.RequestResponder object at 0x000002C775D337D0>
+2025-07-23 00:20:07,144 - mcp.server.lowlevel.server - INFO - [server.py:625] - Processing request of type CallToolRequest
+2025-07-23 00:20:07,144 - mcp.server.lowlevel.server - DEBUG - [server.py:627] - Dispatching request of type CallToolRequest
+2025-07-23 00:20:07,144 - UnrealMCP - WARNING - [unreal_mcp_server.py:222] - Existing connection failed: 'NoneType' object has no attribute 'sendall'
+2025-07-23 00:20:07,144 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:20:07,145 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:20:07,145 - UnrealMCP - INFO - [unreal_mcp_server.py:231] - Successfully reconnected to Unreal Engine
+2025-07-23 00:20:07,145 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:20:07,145 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:20:07,146 - UnrealMCP - INFO - [unreal_mcp_server.py:151] - Sending command: {"type": "delete_actor", "params": {"name": "MyWall"}}
+2025-07-23 00:20:07,256 - UnrealMCP - INFO - [unreal_mcp_server.py:101] - Received complete response (218 bytes)
+2025-07-23 00:20:07,256 - UnrealMCP - INFO - [unreal_mcp_server.py:159] - Complete response from Unreal: {'status': 'success', 'result': {'deleted_actor': {'name': 'MyWall', 'class': 'StaticMeshActor', 'location': [500, 0, 100], 'rotation': [0, 0, 0], 'scale': [1, 1, 1]}}}
+2025-07-23 00:20:07,258 - mcp.server.lowlevel.server - DEBUG - [server.py:668] - Response sent
+2025-07-23 00:20:10,902 - mcp.server.lowlevel.server - DEBUG - [server.py:588] - Received message: <mcp.shared.session.RequestResponder object at 0x000002C775CDA6C0>
+2025-07-23 00:20:10,903 - mcp.server.lowlevel.server - INFO - [server.py:625] - Processing request of type CallToolRequest
+2025-07-23 00:20:10,903 - mcp.server.lowlevel.server - DEBUG - [server.py:627] - Dispatching request of type CallToolRequest
+2025-07-23 00:20:10,903 - UnrealMCP - WARNING - [unreal_mcp_server.py:222] - Existing connection failed: 'NoneType' object has no attribute 'sendall'
+2025-07-23 00:20:10,903 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:20:10,926 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:20:10,926 - UnrealMCP - INFO - [unreal_mcp_server.py:231] - Successfully reconnected to Unreal Engine
+2025-07-23 00:20:10,926 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:20:10,927 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:20:10,927 - UnrealMCP - INFO - [unreal_mcp_server.py:151] - Sending command: {"type": "create_blueprint", "params": {"name": "BP_LoggingWall", "parent_class": "StaticMeshActor"}}
+2025-07-23 00:20:11,087 - UnrealMCP - INFO - [unreal_mcp_server.py:101] - Received complete response (121 bytes)
+2025-07-23 00:20:11,087 - UnrealMCP - INFO - [unreal_mcp_server.py:159] - Complete response from Unreal: {'status': 'success', 'result': {'name': 'BP_LoggingWall', 'path': '/Game/Blueprints/BP_LoggingWall'}}
+2025-07-23 00:20:11,087 - UnrealMCP - INFO - [blueprint_tools.py:42] - Blueprint creation response: {'status': 'success', 'result': {'name': 'BP_LoggingWall', 'path': '/Game/Blueprints/BP_LoggingWall'}}
+2025-07-23 00:20:11,088 - mcp.server.lowlevel.server - DEBUG - [server.py:668] - Response sent
+2025-07-23 00:20:59,077 - mcp.server.lowlevel.server - DEBUG - [server.py:588] - Received message: <mcp.shared.session.RequestResponder object at 0x000002C776F8B260>
+2025-07-23 00:20:59,077 - mcp.server.lowlevel.server - INFO - [server.py:625] - Processing request of type CallToolRequest
+2025-07-23 00:20:59,077 - mcp.server.lowlevel.server - DEBUG - [server.py:627] - Dispatching request of type CallToolRequest
+2025-07-23 00:20:59,078 - UnrealMCP - WARNING - [unreal_mcp_server.py:222] - Existing connection failed: 'NoneType' object has no attribute 'sendall'
+2025-07-23 00:20:59,078 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:20:59,078 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:20:59,078 - UnrealMCP - INFO - [unreal_mcp_server.py:231] - Successfully reconnected to Unreal Engine
+2025-07-23 00:20:59,078 - UnrealMCP - INFO - [blueprint_tools.py:107] - Adding component to blueprint with params: {'blueprint_name': 'BP_LoggingWall', 'component_type': 'StaticMeshComponent', 'component_name': 'StaticMesh', 'location': [0.0, 0.0, 0.0], 'rotation': [0.0, 0.0, 0.0], 'scale': [1.0, 1.0, 1.0]}
+2025-07-23 00:20:59,078 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:20:59,079 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:20:59,079 - UnrealMCP - INFO - [unreal_mcp_server.py:151] - Sending command: {"type": "add_component_to_blueprint", "params": {"blueprint_name": "BP_LoggingWall", "component_type": "StaticMeshComponent", "component_name": "StaticMesh", "location": [0.0, 0.0, 0.0], "rotation": [0.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0]}}
+2025-07-23 00:20:59,287 - UnrealMCP - INFO - [unreal_mcp_server.py:101] - Received complete response (125 bytes)
+2025-07-23 00:20:59,287 - UnrealMCP - INFO - [unreal_mcp_server.py:159] - Complete response from Unreal: {'status': 'success', 'result': {'component_name': 'StaticMesh', 'component_type': 'StaticMeshComponent'}}
+2025-07-23 00:20:59,287 - UnrealMCP - INFO - [blueprint_tools.py:114] - Component addition response: {'status': 'success', 'result': {'component_name': 'StaticMesh', 'component_type': 'StaticMeshComponent'}}
+2025-07-23 00:20:59,288 - mcp.server.lowlevel.server - DEBUG - [server.py:668] - Response sent
+2025-07-23 00:20:59,289 - mcp.server.lowlevel.server - DEBUG - [server.py:588] - Received message: <mcp.shared.session.RequestResponder object at 0x000002C775D337D0>
+2025-07-23 00:20:59,289 - mcp.server.lowlevel.server - INFO - [server.py:625] - Processing request of type CallToolRequest
+2025-07-23 00:20:59,289 - mcp.server.lowlevel.server - DEBUG - [server.py:627] - Dispatching request of type CallToolRequest
+2025-07-23 00:20:59,289 - UnrealMCP - WARNING - [unreal_mcp_server.py:222] - Existing connection failed: 'NoneType' object has no attribute 'sendall'
+2025-07-23 00:20:59,289 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:20:59,290 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:20:59,290 - UnrealMCP - INFO - [unreal_mcp_server.py:231] - Successfully reconnected to Unreal Engine
+2025-07-23 00:20:59,290 - UnrealMCP - INFO - [blueprint_tools.py:154] - Setting static mesh properties with params: {'blueprint_name': 'BP_LoggingWall', 'component_name': 'StaticMesh', 'static_mesh': '/Engine/BasicShapes/Cube.Cube'}
+2025-07-23 00:20:59,290 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:20:59,290 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:20:59,290 - UnrealMCP - INFO - [unreal_mcp_server.py:151] - Sending command: {"type": "set_static_mesh_properties", "params": {"blueprint_name": "BP_LoggingWall", "component_name": "StaticMesh", "static_mesh": "/Engine/BasicShapes/Cube.Cube"}}
+2025-07-23 00:20:59,490 - UnrealMCP - INFO - [unreal_mcp_server.py:101] - Received complete response (76 bytes)
+2025-07-23 00:20:59,490 - UnrealMCP - INFO - [unreal_mcp_server.py:159] - Complete response from Unreal: {'status': 'success', 'result': {'component': 'StaticMesh'}}
+2025-07-23 00:20:59,491 - UnrealMCP - INFO - [blueprint_tools.py:161] - Set static mesh properties response: {'status': 'success', 'result': {'component': 'StaticMesh'}}
+2025-07-23 00:20:59,492 - mcp.server.lowlevel.server - DEBUG - [server.py:588] - Received message: <mcp.shared.session.RequestResponder object at 0x000002C776FCFB90>
+2025-07-23 00:20:59,492 - mcp.server.lowlevel.server - INFO - [server.py:625] - Processing request of type CallToolRequest
+2025-07-23 00:20:59,492 - mcp.server.lowlevel.server - DEBUG - [server.py:627] - Dispatching request of type CallToolRequest
+2025-07-23 00:20:59,492 - UnrealMCP - WARNING - [unreal_mcp_server.py:222] - Existing connection failed: 'NoneType' object has no attribute 'sendall'
+2025-07-23 00:20:59,492 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:20:59,493 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:20:59,493 - UnrealMCP - INFO - [unreal_mcp_server.py:231] - Successfully reconnected to Unreal Engine
+2025-07-23 00:20:59,493 - UnrealMCP - INFO - [node_tools.py:56] - Adding event node 'ReceiveHit' to blueprint 'BP_LoggingWall'
+2025-07-23 00:20:59,493 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:20:59,494 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:20:59,494 - UnrealMCP - INFO - [unreal_mcp_server.py:151] - Sending command: {"type": "add_blueprint_event_node", "params": {"blueprint_name": "BP_LoggingWall", "event_name": "ReceiveHit", "node_position": [0, 0]}}
+2025-07-23 00:20:59,702 - UnrealMCP - INFO - [unreal_mcp_server.py:101] - Received complete response (96 bytes)
+2025-07-23 00:20:59,702 - UnrealMCP - INFO - [unreal_mcp_server.py:159] - Complete response from Unreal: {'status': 'success', 'result': {'node_id': '00000000000000000000000000000000'}}
+2025-07-23 00:20:59,702 - UnrealMCP - INFO - [node_tools.py:63] - Event node creation response: {'status': 'success', 'result': {'node_id': '00000000000000000000000000000000'}}
+2025-07-23 00:20:59,704 - mcp.server.lowlevel.server - DEBUG - [server.py:668] - Response sent
+2025-07-23 00:20:59,704 - mcp.server.lowlevel.server - DEBUG - [server.py:588] - Received message: <mcp.shared.session.RequestResponder object at 0x000002C776FBDF70>
+2025-07-23 00:20:59,704 - mcp.server.lowlevel.server - INFO - [server.py:625] - Processing request of type CallToolRequest
+2025-07-23 00:20:59,704 - mcp.server.lowlevel.server - DEBUG - [server.py:627] - Dispatching request of type CallToolRequest
+2025-07-23 00:20:59,704 - UnrealMCP - WARNING - [unreal_mcp_server.py:222] - Existing connection failed: 'NoneType' object has no attribute 'sendall'
+2025-07-23 00:20:59,704 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:20:59,705 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:20:59,705 - UnrealMCP - INFO - [unreal_mcp_server.py:231] - Successfully reconnected to Unreal Engine
+2025-07-23 00:20:59,705 - UnrealMCP - INFO - [node_tools.py:166] - Adding function node 'PrintString' to blueprint 'BP_LoggingWall'
+2025-07-23 00:20:59,705 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:20:59,705 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:20:59,706 - UnrealMCP - INFO - [unreal_mcp_server.py:151] - Sending command: {"type": "add_blueprint_function_node", "params": {"blueprint_name": "BP_LoggingWall", "target": "KismetSystemLibrary", "function_name": "PrintString", "params": "InString=Character hit the wall!", "node_position": [0, 0]}}
+2025-07-23 00:20:59,905 - UnrealMCP - INFO - [unreal_mcp_server.py:101] - Received complete response (96 bytes)
+2025-07-23 00:20:59,906 - UnrealMCP - INFO - [unreal_mcp_server.py:159] - Complete response from Unreal: {'status': 'success', 'result': {'node_id': '473D31034D14B73662A1C5A8A55709C5'}}
+2025-07-23 00:20:59,906 - UnrealMCP - INFO - [node_tools.py:173] - Function node creation response: {'status': 'success', 'result': {'node_id': '473D31034D14B73662A1C5A8A55709C5'}}
+2025-07-23 00:20:59,908 - mcp.server.lowlevel.server - DEBUG - [server.py:668] - Response sent
+2025-07-23 00:20:59,908 - mcp.server.lowlevel.server - DEBUG - [server.py:668] - Response sent
+2025-07-23 00:21:11,867 - mcp.server.lowlevel.server - DEBUG - [server.py:588] - Received message: <mcp.shared.session.RequestResponder object at 0x000002C776F8A390>
+2025-07-23 00:21:11,867 - mcp.server.lowlevel.server - INFO - [server.py:625] - Processing request of type CallToolRequest
+2025-07-23 00:21:11,867 - mcp.server.lowlevel.server - DEBUG - [server.py:627] - Dispatching request of type CallToolRequest
+2025-07-23 00:21:11,867 - UnrealMCP - WARNING - [unreal_mcp_server.py:222] - Existing connection failed: 'NoneType' object has no attribute 'sendall'
+2025-07-23 00:21:11,867 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:21:11,868 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:21:11,868 - UnrealMCP - INFO - [unreal_mcp_server.py:231] - Successfully reconnected to Unreal Engine
+2025-07-23 00:21:11,868 - UnrealMCP - INFO - [node_tools.py:415] - Finding nodes in blueprint 'BP_LoggingWall'
+2025-07-23 00:21:11,868 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:21:11,868 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:21:11,868 - UnrealMCP - INFO - [unreal_mcp_server.py:151] - Sending command: {"type": "find_blueprint_nodes", "params": {"blueprint_name": "BP_LoggingWall", "node_type": "Event", "event_type": null}}
+2025-07-23 00:21:11,988 - UnrealMCP - INFO - [unreal_mcp_server.py:101] - Received complete response (91 bytes)
+2025-07-23 00:21:11,988 - UnrealMCP - INFO - [unreal_mcp_server.py:159] - Complete response from Unreal: {'status': 'error', 'error': "Missing 'event_name' parameter for Event node search"}
+2025-07-23 00:21:11,988 - UnrealMCP - ERROR - [unreal_mcp_server.py:164] - Unreal error (status=error): Missing 'event_name' parameter for Event node search
+2025-07-23 00:21:11,988 - UnrealMCP - INFO - [node_tools.py:422] - Node find response: {'status': 'error', 'error': "Missing 'event_name' parameter for Event node search"}
+2025-07-23 00:21:11,989 - mcp.server.lowlevel.server - DEBUG - [server.py:668] - Response sent
+2025-07-23 00:21:11,990 - mcp.server.lowlevel.server - DEBUG - [server.py:588] - Received message: <mcp.shared.session.RequestResponder object at 0x000002C776FCFB90>
+2025-07-23 00:21:11,990 - mcp.server.lowlevel.server - INFO - [server.py:625] - Processing request of type CallToolRequest
+2025-07-23 00:21:11,990 - mcp.server.lowlevel.server - DEBUG - [server.py:627] - Dispatching request of type CallToolRequest
+2025-07-23 00:21:11,990 - UnrealMCP - WARNING - [unreal_mcp_server.py:222] - Existing connection failed: 'NoneType' object has no attribute 'sendall'
+2025-07-23 00:21:11,990 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:21:11,991 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:21:11,991 - UnrealMCP - INFO - [unreal_mcp_server.py:231] - Successfully reconnected to Unreal Engine
+2025-07-23 00:21:11,991 - UnrealMCP - INFO - [node_tools.py:415] - Finding nodes in blueprint 'BP_LoggingWall'
+2025-07-23 00:21:11,991 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:21:11,991 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:21:11,991 - UnrealMCP - INFO - [unreal_mcp_server.py:151] - Sending command: {"type": "find_blueprint_nodes", "params": {"blueprint_name": "BP_LoggingWall", "node_type": "Function", "event_type": null}}
+2025-07-23 00:21:12,202 - UnrealMCP - INFO - [unreal_mcp_server.py:101] - Received complete response (67 bytes)
+2025-07-23 00:21:12,202 - UnrealMCP - INFO - [unreal_mcp_server.py:159] - Complete response from Unreal: {'status': 'success', 'result': {'node_guids': []}}
+2025-07-23 00:21:12,202 - UnrealMCP - INFO - [node_tools.py:422] - Node find response: {'status': 'success', 'result': {'node_guids': []}}
+2025-07-23 00:21:12,204 - mcp.server.lowlevel.server - DEBUG - [server.py:668] - Response sent
+2025-07-23 00:21:21,540 - mcp.server.lowlevel.server - DEBUG - [server.py:588] - Received message: <mcp.shared.session.RequestResponder object at 0x000002C776F8A900>
+2025-07-23 00:21:21,541 - mcp.server.lowlevel.server - INFO - [server.py:625] - Processing request of type CallToolRequest
+2025-07-23 00:21:21,541 - mcp.server.lowlevel.server - DEBUG - [server.py:627] - Dispatching request of type CallToolRequest
+2025-07-23 00:21:21,541 - UnrealMCP - WARNING - [unreal_mcp_server.py:222] - Existing connection failed: 'NoneType' object has no attribute 'sendall'
+2025-07-23 00:21:21,541 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:21:21,541 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:21:21,541 - UnrealMCP - INFO - [unreal_mcp_server.py:231] - Successfully reconnected to Unreal Engine
+2025-07-23 00:21:21,541 - UnrealMCP - INFO - [editor_tools.py:354] - Spawning blueprint actor with params: {'blueprint_name': 'BP_LoggingWall', 'actor_name': 'LoggingWall_1', 'location': [500.0, 0.0, 100.0], 'rotation': [0.0, 0.0, 0.0]}
+2025-07-23 00:21:21,541 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:21:21,565 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:21:21,565 - UnrealMCP - INFO - [unreal_mcp_server.py:151] - Sending command: {"type": "spawn_blueprint_actor", "params": {"blueprint_name": "BP_LoggingWall", "actor_name": "LoggingWall_1", "location": [500.0, 0.0, 100.0], "rotation": [0.0, 0.0, 0.0]}}
+2025-07-23 00:21:21,658 - UnrealMCP - DEBUG - [unreal_mcp_server.py:105] - Received partial response, waiting for more data...
+2025-07-23 00:21:26,661 - UnrealMCP - WARNING - [unreal_mcp_server.py:111] - Socket timeout during receive
+2025-07-23 00:21:26,661 - UnrealMCP - ERROR - [unreal_mcp_server.py:190] - Error sending command: Timeout receiving Unreal response
+2025-07-23 00:21:26,661 - UnrealMCP - INFO - [editor_tools.py:361] - Spawn blueprint actor response: {'status': 'error', 'error': 'Timeout receiving Unreal response'}
+2025-07-23 00:21:26,662 - mcp.server.lowlevel.server - DEBUG - [server.py:668] - Response sent
+2025-07-23 00:24:37,024 - UnrealMCP - INFO - [unreal_mcp_server.py:259] - Unreal MCP server shut down
+2025-07-23 00:25:03,141 - mcp.server.lowlevel.server - DEBUG - [server.py:154] - Initializing server 'UnrealMCP'
+2025-07-23 00:25:03,157 - mcp.server.lowlevel.server - DEBUG - [server.py:386] - Registering handler for ListToolsRequest
+2025-07-23 00:25:03,157 - mcp.server.lowlevel.server - DEBUG - [server.py:447] - Registering handler for CallToolRequest
+2025-07-23 00:25:03,157 - mcp.server.lowlevel.server - DEBUG - [server.py:263] - Registering handler for ListResourcesRequest
+2025-07-23 00:25:03,157 - mcp.server.lowlevel.server - DEBUG - [server.py:291] - Registering handler for ReadResourceRequest
+2025-07-23 00:25:03,157 - mcp.server.lowlevel.server - DEBUG - [server.py:235] - Registering handler for PromptListRequest
+2025-07-23 00:25:03,157 - mcp.server.lowlevel.server - DEBUG - [server.py:250] - Registering handler for GetPromptRequest
+2025-07-23 00:25:03,157 - mcp.server.lowlevel.server - DEBUG - [server.py:276] - Registering handler for ListResourceTemplatesRequest
+2025-07-23 00:25:03,185 - UnrealMCP - INFO - [editor_tools.py:369] - Editor tools registered successfully
+2025-07-23 00:25:03,194 - UnrealMCP - INFO - [blueprint_tools.py:420] - Blueprint tools registered successfully
+2025-07-23 00:25:03,204 - UnrealMCP - INFO - [node_tools.py:430] - Blueprint node tools registered successfully
+2025-07-23 00:25:03,205 - UnrealMCP - INFO - [project_tools.py:64] - Project tools registered successfully
+2025-07-23 00:25:03,213 - UnrealMCP - INFO - [umg_tools.py:333] - UMG tools registered successfully
+2025-07-23 00:25:03,213 - UnrealMCP - INFO - [unreal_mcp_server.py:376] - Starting MCP server with stdio transport
+2025-07-23 00:25:03,217 - asyncio - DEBUG - [proactor_events.py:634] - Using proactor: IocpProactor
+2025-07-23 00:25:03,224 - UnrealMCP - INFO - [unreal_mcp_server.py:242] - UnrealMCP server starting up
+2025-07-23 00:25:03,224 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:25:03,225 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:25:03,225 - UnrealMCP - INFO - [unreal_mcp_server.py:246] - Connected to Unreal Engine on startup
+2025-07-23 00:25:03,228 - mcp.server.lowlevel.server - DEBUG - [server.py:588] - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2025-07-23 00:25:03,229 - mcp.server.lowlevel.server - DEBUG - [server.py:588] - Received message: <mcp.shared.session.RequestResponder object at 0x000001E14205D0A0>
+2025-07-23 00:25:03,229 - mcp.server.lowlevel.server - INFO - [server.py:625] - Processing request of type ListToolsRequest
+2025-07-23 00:25:03,229 - mcp.server.lowlevel.server - DEBUG - [server.py:627] - Dispatching request of type ListToolsRequest
+2025-07-23 00:25:03,230 - mcp.server.lowlevel.server - DEBUG - [server.py:668] - Response sent
+2025-07-23 00:29:41,471 - mcp.server.lowlevel.server - DEBUG - [server.py:588] - Received message: <mcp.shared.session.RequestResponder object at 0x000001E14208B8F0>
+2025-07-23 00:29:41,472 - mcp.server.lowlevel.server - INFO - [server.py:625] - Processing request of type CallToolRequest
+2025-07-23 00:29:41,472 - mcp.server.lowlevel.server - DEBUG - [server.py:627] - Dispatching request of type CallToolRequest
+2025-07-23 00:29:41,477 - mcp.server.lowlevel.server - DEBUG - [server.py:154] - Initializing server 'UnrealMCP'
+2025-07-23 00:29:41,477 - mcp.server.lowlevel.server - DEBUG - [server.py:386] - Registering handler for ListToolsRequest
+2025-07-23 00:29:41,477 - mcp.server.lowlevel.server - DEBUG - [server.py:447] - Registering handler for CallToolRequest
+2025-07-23 00:29:41,477 - mcp.server.lowlevel.server - DEBUG - [server.py:263] - Registering handler for ListResourcesRequest
+2025-07-23 00:29:41,477 - mcp.server.lowlevel.server - DEBUG - [server.py:291] - Registering handler for ReadResourceRequest
+2025-07-23 00:29:41,477 - mcp.server.lowlevel.server - DEBUG - [server.py:235] - Registering handler for PromptListRequest
+2025-07-23 00:29:41,477 - mcp.server.lowlevel.server - DEBUG - [server.py:250] - Registering handler for GetPromptRequest
+2025-07-23 00:29:41,477 - mcp.server.lowlevel.server - DEBUG - [server.py:276] - Registering handler for ListResourceTemplatesRequest
+2025-07-23 00:29:41,486 - UnrealMCP - INFO - [editor_tools.py:369] - Editor tools registered successfully
+2025-07-23 00:29:41,494 - UnrealMCP - INFO - [blueprint_tools.py:420] - Blueprint tools registered successfully
+2025-07-23 00:29:41,506 - UnrealMCP - INFO - [node_tools.py:430] - Blueprint node tools registered successfully
+2025-07-23 00:29:41,507 - UnrealMCP - INFO - [project_tools.py:64] - Project tools registered successfully
+2025-07-23 00:29:41,515 - UnrealMCP - INFO - [umg_tools.py:333] - UMG tools registered successfully
+2025-07-23 00:29:41,515 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:29:41,531 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:29:41,531 - UnrealMCP - INFO - [node_tools.py:269] - Adding variable 'IsWallRunning' to blueprint 'BP_ThirdPersonCharacter'
+2025-07-23 00:29:41,532 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:29:41,533 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:29:41,533 - UnrealMCP - INFO - [unreal_mcp_server.py:151] - Sending command: {"type": "add_blueprint_variable", "params": {"blueprint_name": "BP_ThirdPersonCharacter", "variable_name": "IsWallRunning", "variable_type": "Boolean", "is_exposed": false}}
+2025-07-23 00:29:41,695 - UnrealMCP - INFO - [unreal_mcp_server.py:101] - Received complete response (83 bytes)
+2025-07-23 00:29:41,695 - UnrealMCP - INFO - [unreal_mcp_server.py:159] - Complete response from Unreal: {'status': 'error', 'error': 'Blueprint not found: BP_ThirdPersonCharacter'}
+2025-07-23 00:29:41,695 - UnrealMCP - ERROR - [unreal_mcp_server.py:164] - Unreal error (status=error): Blueprint not found: BP_ThirdPersonCharacter
+2025-07-23 00:29:41,695 - UnrealMCP - INFO - [node_tools.py:276] - Variable creation response: {'status': 'error', 'error': 'Blueprint not found: BP_ThirdPersonCharacter'}
+2025-07-23 00:29:41,698 - mcp.server.lowlevel.server - DEBUG - [server.py:668] - Response sent
+2025-07-23 00:29:41,699 - mcp.server.lowlevel.server - DEBUG - [server.py:588] - Received message: <mcp.shared.session.RequestResponder object at 0x000001E14205D430>
+2025-07-23 00:29:41,699 - mcp.server.lowlevel.server - INFO - [server.py:625] - Processing request of type CallToolRequest
+2025-07-23 00:29:41,699 - mcp.server.lowlevel.server - DEBUG - [server.py:627] - Dispatching request of type CallToolRequest
+2025-07-23 00:29:41,700 - UnrealMCP - WARNING - [unreal_mcp_server.py:222] - Existing connection failed: 'NoneType' object has no attribute 'sendall'
+2025-07-23 00:29:41,700 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:29:41,700 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:29:41,700 - UnrealMCP - INFO - [unreal_mcp_server.py:231] - Successfully reconnected to Unreal Engine
+2025-07-23 00:29:41,700 - UnrealMCP - INFO - [node_tools.py:269] - Adding variable 'WallRunDirection' to blueprint 'BP_ThirdPersonCharacter'
+2025-07-23 00:29:41,700 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:29:41,717 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:29:41,717 - UnrealMCP - INFO - [unreal_mcp_server.py:151] - Sending command: {"type": "add_blueprint_variable", "params": {"blueprint_name": "BP_ThirdPersonCharacter", "variable_name": "WallRunDirection", "variable_type": "Vector", "is_exposed": false}}
+2025-07-23 00:29:41,896 - UnrealMCP - INFO - [unreal_mcp_server.py:101] - Received complete response (83 bytes)
+2025-07-23 00:29:41,896 - UnrealMCP - INFO - [unreal_mcp_server.py:159] - Complete response from Unreal: {'status': 'error', 'error': 'Blueprint not found: BP_ThirdPersonCharacter'}
+2025-07-23 00:29:41,897 - UnrealMCP - ERROR - [unreal_mcp_server.py:164] - Unreal error (status=error): Blueprint not found: BP_ThirdPersonCharacter
+2025-07-23 00:29:41,897 - UnrealMCP - INFO - [node_tools.py:276] - Variable creation response: {'status': 'error', 'error': 'Blueprint not found: BP_ThirdPersonCharacter'}
+2025-07-23 00:29:41,898 - mcp.server.lowlevel.server - DEBUG - [server.py:668] - Response sent
+2025-07-23 00:29:55,141 - mcp.server.lowlevel.server - DEBUG - [server.py:588] - Received message: <mcp.shared.session.RequestResponder object at 0x000001E14205D2B0>
+2025-07-23 00:29:55,141 - mcp.server.lowlevel.server - INFO - [server.py:625] - Processing request of type CallToolRequest
+2025-07-23 00:29:55,141 - mcp.server.lowlevel.server - DEBUG - [server.py:627] - Dispatching request of type CallToolRequest
+2025-07-23 00:29:55,141 - UnrealMCP - WARNING - [unreal_mcp_server.py:222] - Existing connection failed: 'NoneType' object has no attribute 'sendall'
+2025-07-23 00:29:55,141 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:29:55,142 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:29:55,142 - UnrealMCP - INFO - [unreal_mcp_server.py:231] - Successfully reconnected to Unreal Engine
+2025-07-23 00:29:55,142 - UnrealMCP - INFO - [node_tools.py:269] - Adding variable 'IsWallRunning' to blueprint '/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.BP_ThirdPersonCharacter_C'
+2025-07-23 00:29:55,142 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:29:55,143 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:29:55,143 - UnrealMCP - INFO - [unreal_mcp_server.py:151] - Sending command: {"type": "add_blueprint_variable", "params": {"blueprint_name": "/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.BP_ThirdPersonCharacter_C", "variable_name": "IsWallRunning", "variable_type": "Boolean", "is_exposed": false}}
+2025-07-23 00:29:58,556 - UnrealMCP - ERROR - [unreal_mcp_server.py:123] - Error during receive: [WinError 10054] 既存の接続はリモート ホストに強制的に切断されました。
+2025-07-23 00:29:58,556 - UnrealMCP - ERROR - [unreal_mcp_server.py:190] - Error sending command: [WinError 10054] 既存の接続はリモート ホストに強制的に切断されました。
+2025-07-23 00:29:58,557 - UnrealMCP - INFO - [node_tools.py:276] - Variable creation response: {'status': 'error', 'error': '[WinError 10054] 既存の接続はリモート ホストに強制的に切断されました。'}
+2025-07-23 00:29:58,558 - mcp.server.lowlevel.server - DEBUG - [server.py:668] - Response sent
+2025-07-23 00:29:58,559 - mcp.server.lowlevel.server - DEBUG - [server.py:588] - Received message: <mcp.shared.session.RequestResponder object at 0x000001E14205D5E0>
+2025-07-23 00:29:58,559 - mcp.server.lowlevel.server - INFO - [server.py:625] - Processing request of type CallToolRequest
+2025-07-23 00:29:58,559 - mcp.server.lowlevel.server - DEBUG - [server.py:627] - Dispatching request of type CallToolRequest
+2025-07-23 00:29:58,559 - UnrealMCP - WARNING - [unreal_mcp_server.py:222] - Existing connection failed: 'NoneType' object has no attribute 'sendall'
+2025-07-23 00:29:58,559 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:30:00,620 - UnrealMCP - ERROR - [unreal_mcp_server.py:67] - Failed to connect to Unreal: [WinError 10061] 対象のコンピューターによって拒否されたため、接続できませんでした。
+2025-07-23 00:30:00,620 - UnrealMCP - WARNING - [unreal_mcp_server.py:228] - Could not reconnect to Unreal Engine
+2025-07-23 00:30:00,620 - UnrealMCP - ERROR - [node_tools.py:266] - Failed to connect to Unreal Engine
+2025-07-23 00:30:00,622 - mcp.server.lowlevel.server - DEBUG - [server.py:668] - Response sent
+2025-07-23 00:30:54,239 - mcp.server.lowlevel.server - DEBUG - [server.py:588] - Received message: <mcp.shared.session.RequestResponder object at 0x000001E14205CE60>
+2025-07-23 00:30:54,239 - mcp.server.lowlevel.server - INFO - [server.py:625] - Processing request of type CallToolRequest
+2025-07-23 00:30:54,239 - mcp.server.lowlevel.server - DEBUG - [server.py:627] - Dispatching request of type CallToolRequest
+2025-07-23 00:30:54,239 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:30:54,241 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:30:54,241 - UnrealMCP - INFO - [node_tools.py:269] - Adding variable 'IsWallRunning' to blueprint 'BP_ThirdPersonCharacter'
+2025-07-23 00:30:54,241 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:30:54,241 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:30:54,241 - UnrealMCP - INFO - [unreal_mcp_server.py:151] - Sending command: {"type": "add_blueprint_variable", "params": {"blueprint_name": "BP_ThirdPersonCharacter", "variable_name": "IsWallRunning", "variable_type": "Boolean", "is_exposed": false}}
+2025-07-23 00:30:54,372 - UnrealMCP - INFO - [unreal_mcp_server.py:101] - Received complete response (83 bytes)
+2025-07-23 00:30:54,372 - UnrealMCP - INFO - [unreal_mcp_server.py:159] - Complete response from Unreal: {'status': 'error', 'error': 'Blueprint not found: BP_ThirdPersonCharacter'}
+2025-07-23 00:30:54,372 - UnrealMCP - ERROR - [unreal_mcp_server.py:164] - Unreal error (status=error): Blueprint not found: BP_ThirdPersonCharacter
+2025-07-23 00:30:54,372 - UnrealMCP - INFO - [node_tools.py:276] - Variable creation response: {'status': 'error', 'error': 'Blueprint not found: BP_ThirdPersonCharacter'}
+2025-07-23 00:30:54,373 - mcp.server.lowlevel.server - DEBUG - [server.py:668] - Response sent
+2025-07-23 00:30:54,374 - mcp.server.lowlevel.server - DEBUG - [server.py:588] - Received message: <mcp.shared.session.RequestResponder object at 0x000001E141E79F40>
+2025-07-23 00:30:54,374 - mcp.server.lowlevel.server - INFO - [server.py:625] - Processing request of type CallToolRequest
+2025-07-23 00:30:54,374 - mcp.server.lowlevel.server - DEBUG - [server.py:627] - Dispatching request of type CallToolRequest
+2025-07-23 00:30:54,374 - UnrealMCP - WARNING - [unreal_mcp_server.py:222] - Existing connection failed: 'NoneType' object has no attribute 'sendall'
+2025-07-23 00:30:54,374 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:30:54,374 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:30:54,374 - UnrealMCP - INFO - [unreal_mcp_server.py:231] - Successfully reconnected to Unreal Engine
+2025-07-23 00:30:54,374 - UnrealMCP - INFO - [node_tools.py:269] - Adding variable 'WallRunDirection' to blueprint 'BP_ThirdPersonCharacter'
+2025-07-23 00:30:54,374 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:30:54,375 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:30:54,375 - UnrealMCP - INFO - [unreal_mcp_server.py:151] - Sending command: {"type": "add_blueprint_variable", "params": {"blueprint_name": "BP_ThirdPersonCharacter", "variable_name": "WallRunDirection", "variable_type": "Vector", "is_exposed": false}}
+2025-07-23 00:30:54,577 - UnrealMCP - INFO - [unreal_mcp_server.py:101] - Received complete response (83 bytes)
+2025-07-23 00:30:54,577 - UnrealMCP - INFO - [unreal_mcp_server.py:159] - Complete response from Unreal: {'status': 'error', 'error': 'Blueprint not found: BP_ThirdPersonCharacter'}
+2025-07-23 00:30:54,577 - UnrealMCP - ERROR - [unreal_mcp_server.py:164] - Unreal error (status=error): Blueprint not found: BP_ThirdPersonCharacter
+2025-07-23 00:30:54,578 - UnrealMCP - INFO - [node_tools.py:276] - Variable creation response: {'status': 'error', 'error': 'Blueprint not found: BP_ThirdPersonCharacter'}
+2025-07-23 00:30:54,579 - mcp.server.lowlevel.server - DEBUG - [server.py:668] - Response sent
+2025-07-23 00:31:25,816 - mcp.server.lowlevel.server - DEBUG - [server.py:588] - Received message: <mcp.shared.session.RequestResponder object at 0x000001E14205D670>
+2025-07-23 00:31:25,816 - mcp.server.lowlevel.server - INFO - [server.py:625] - Processing request of type CallToolRequest
+2025-07-23 00:31:25,816 - mcp.server.lowlevel.server - DEBUG - [server.py:627] - Dispatching request of type CallToolRequest
+2025-07-23 00:31:25,817 - UnrealMCP - WARNING - [unreal_mcp_server.py:222] - Existing connection failed: 'NoneType' object has no attribute 'sendall'
+2025-07-23 00:31:25,817 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:31:25,817 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:31:25,817 - UnrealMCP - INFO - [unreal_mcp_server.py:231] - Successfully reconnected to Unreal Engine
+2025-07-23 00:31:25,817 - UnrealMCP - INFO - [node_tools.py:269] - Adding variable 'IsWallRunning' to blueprint '/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.BP_ThirdPersonCharacter'
+2025-07-23 00:31:25,817 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:31:25,818 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:31:25,818 - UnrealMCP - INFO - [unreal_mcp_server.py:151] - Sending command: {"type": "add_blueprint_variable", "params": {"blueprint_name": "/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.BP_ThirdPersonCharacter", "variable_name": "IsWallRunning", "variable_type": "Boolean", "is_exposed": false}}
+2025-07-23 00:31:30,825 - UnrealMCP - WARNING - [unreal_mcp_server.py:111] - Socket timeout during receive
+2025-07-23 00:31:30,825 - UnrealMCP - ERROR - [unreal_mcp_server.py:190] - Error sending command: Timeout receiving Unreal response
+2025-07-23 00:31:30,825 - UnrealMCP - INFO - [node_tools.py:276] - Variable creation response: {'status': 'error', 'error': 'Timeout receiving Unreal response'}
+2025-07-23 00:31:30,826 - mcp.server.lowlevel.server - DEBUG - [server.py:668] - Response sent
+2025-07-23 00:31:30,827 - mcp.server.lowlevel.server - DEBUG - [server.py:588] - Received message: <mcp.shared.session.RequestResponder object at 0x000001E142097D10>
+2025-07-23 00:31:30,828 - mcp.server.lowlevel.server - INFO - [server.py:625] - Processing request of type CallToolRequest
+2025-07-23 00:31:30,828 - mcp.server.lowlevel.server - DEBUG - [server.py:627] - Dispatching request of type CallToolRequest
+2025-07-23 00:31:30,828 - UnrealMCP - WARNING - [unreal_mcp_server.py:222] - Existing connection failed: 'NoneType' object has no attribute 'sendall'
+2025-07-23 00:31:30,828 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:31:30,828 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:31:30,828 - UnrealMCP - INFO - [unreal_mcp_server.py:231] - Successfully reconnected to Unreal Engine
+2025-07-23 00:31:30,828 - UnrealMCP - INFO - [node_tools.py:269] - Adding variable 'WallRunDirection' to blueprint '/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.BP_ThirdPersonCharacter'
+2025-07-23 00:31:30,828 - UnrealMCP - INFO - [unreal_mcp_server.py:49] - Connecting to Unreal at 127.0.0.1:55557...
+2025-07-23 00:31:30,829 - UnrealMCP - INFO - [unreal_mcp_server.py:63] - Connected to Unreal Engine
+2025-07-23 00:31:30,829 - UnrealMCP - INFO - [unreal_mcp_server.py:151] - Sending command: {"type": "add_blueprint_variable", "params": {"blueprint_name": "/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.BP_ThirdPersonCharacter", "variable_name": "WallRunDirection", "variable_type": "Vector", "is_exposed": false}}
+2025-07-23 00:31:35,840 - UnrealMCP - WARNING - [unreal_mcp_server.py:111] - Socket timeout during receive
+2025-07-23 00:31:35,840 - UnrealMCP - ERROR - [unreal_mcp_server.py:190] - Error sending command: Timeout receiving Unreal response
+2025-07-23 00:31:35,840 - UnrealMCP - INFO - [node_tools.py:276] - Variable creation response: {'status': 'error', 'error': 'Timeout receiving Unreal response'}
+2025-07-23 00:31:35,842 - mcp.server.lowlevel.server - DEBUG - [server.py:668] - Response sent
